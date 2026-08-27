@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="text" placeholder="name" id="d1" >
+  <input type="text" placeholder="course" id="d2" >
+  <input type="tel" placeholder="mobile" id="d3"> 
+  <button onclick="f1()">click</button>
+  <div id="hey">
+  <p id="da"></p>
+  <p id="dd"></p>
+  <p id="dc"></p>
+  <p id="db"></p>
+  </div>
+  <script>
+    function f1(){
+      let a = document.getElementById("d1").value;
+      let b = document.getElementById("d2").value;
+      let c= document.getElementById("d3").value; 
+      document.getElementById("hey").style.backgroundColor="green";
+      document.getElementById("hey").style.height="200px";
+      document.getElementById("hey").style.width="150px";
+      document.getElementById("hey").style.textAlign="center";
+      document.getElementById("hey").style.borderColor="violet";
+      document.getElementById("hey").style.borderStyle="solid";
+      document.getElementById("hey").style.margin="100px";
+      document.getElementById("hey").style.backgroundImage = 'url("videos/ID.jpeg")';
+      document.getElementById("hey").style.backgroundRepeat="no repeat";
+      document.getElementById("hey").style.borderRadius="20px";
+      
+
+      document.getElementById("da").innerHTML="here is you ID"
+      document.getElementById("dd").innerHTML="name : "+a;
+      document.getElementById("dc").innerHTML="course : "+b;
+      document.getElementById("db").innerHTML="mobile : "+c;
+    }
+  </script>
+</body>
+</html>

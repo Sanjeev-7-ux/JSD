@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>College Admission</title>
+</head>
+<body>
+
+<input type="number" id="percentage" placeholder="Enter Percentage">
+<input type="number" id="age" placeholder="Enter Age">
+
+<button onclick="checkAdmission()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function checkAdmission() {
+
+    let percentage = Number(document.getElementById("percentage").value);
+    let age = Number(document.getElementById("age").value);
+
+    if (percentage >= 60) {
+
+        if (age >= 18) {
+            document.getElementById("result").innerHTML = "Admission Approved";
+        } else {
+            document.getElementById("result").innerHTML = "Age Not Eligible";
+        }
+
+    } else {
+        document.getElementById("result").innerHTML = "Marks Not Eligible";
+    }
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>

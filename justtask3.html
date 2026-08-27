@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  let deposit = Number(prompt("Enter deposit amount:"));
+
+let interestRate;
+let interest;
+let maturityAmount;
+
+if (deposit >= 100000) {
+    interestRate = 8;
+} 
+else if (deposit >= 50000) {
+    interestRate = 6;
+} 
+else {
+    interestRate = 4;
+}
+
+interest = deposit * interestRate / 100;
+maturityAmount = deposit + interest;
+
+document.write("Deposit Amount: ₹" + deposit + "<br>");
+document.write("Interest Rate: " + interestRate + "%<br>");
+document.write("Interest: ₹" + interest + "<br>");
+document.write("Maturity Amount: ₹" + maturityAmount);
+</body>
+</html>

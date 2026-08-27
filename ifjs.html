@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <label>mark</label>
+  <input type="tel" id="sd">
+   <label>gd</label>
+  <input type="tel" id="fg">
+   <label>tech</label>
+  <input type="tel" id="hj">
+  <button onclick="hey()">calculate</button>
+  <p id="ss"></p>
+  <script>
+    function hey(){
+      let apti = document.getElementById("sd").value
+      let  gd = document.getElementById("fg").value
+      let tech = document.getElementById("hj").value
+      if (apti >= 50) {
+        document.getElementById("ss").innerHTML = "Selected for next round";
+        if (gd >= 60 && gd<=80) {
+          document.getElementById("ss").innerHTML = "Well selected for next round";
+          if (tech >= 80) {
+            document.getElementById("ss").innerHTML = "Wow! Clear all rounds";
+          } else {
+             document.getElementById("ss").innerHTML = "Sorry, you are not eligible for this. You did not pass the Technical round";
+          }
+        } else {
+           document.getElementById("ss").innerHTML = "Sorry, you did not pass the GD round";
+           }
+          } else {
+             document.getElementById("ss").innerHTML = "Sorry, you are not eligible for this. You did not pass the Aptitude round";
+          }
+        }
+      
+  </script>
+</body>
+</html>

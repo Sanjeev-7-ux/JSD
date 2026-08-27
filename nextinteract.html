@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form>
+    <label>order amount</label>
+    <input type="number" id="order amount">
+    <input type="submit" onclick="hi()">
+  </form>
+  <script>
+    function hi(){
+    let a = document.getElementById("order amount").value;
+if (a>1000){
+ document.write("ball"+"<br>")
+ document.write("your price more than 1000"+"<br>")
+ document.write("free delivary for you"+"<br>")
+ document.write("finally bill:"+a)}
+}
+  </script>
+</body>
+</html>

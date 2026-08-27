@@ -1,0 +1,31 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+    text-align: center;
+    padding-top: 100px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#result {
+    font-size: 20px;
+    background-color: white;
+    border: 2px solid violet;
+    border-radius: 10px;
+    padding: 10px;
+    width: 200px;
+    margin: 20px auto;
+}

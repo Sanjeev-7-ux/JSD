@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form>
+    <lable>product name</lable>
+    <input type="text " id="product name">
+    <lable>product price</lable>
+    <input type="number" id="product price">
+    <lable>quantity </lable>
+    <input type="number" " id="quantity">
+    <input type="submit" onclick="hello()">
+  </form>
+  <script>
+    function hello(){
+      let a = document.getElementById("product name").value;
+      let b = document.getElementById("product price").value;
+      let c = document.getElementById("quantity").value;
+      let d = b*c;
+      document.write("product name:"+a+"<br>")
+      document.write("product price:"+b+"<br>")
+      document.write("quantity:"+c+"<br>")
+      document.write("total:"+d)
+    }
+  </script>
+</body>
+</html>

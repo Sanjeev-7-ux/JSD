@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="box">
+
+        <input type="tel" placeholder="Height in cm" id="height">
+
+        <input type="tel" placeholder="Weight in kg" id="weight">
+
+        <p id="d3"></p>
+
+        <button onclick="f1()">Check My BMI</button>
+
+    </div>
+
+    <script>
+        function f1() {
+            let height = document.getElementById("height").value;
+            let weight = document.getElementById("weight").value;
+
+            let heighta = height / 100;
+            let bmi = weight / (heighta * heighta);
+
+            document.getElementById("d3").innerHTML = bmi;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="tel" placeholder="age" id="sh">
+  <p id="ss"></p>
+  <button onclick="hey()"></button>
+  <script>
+    function hey(){
+      let age = document.getElementById("sh").value;
+      if(age>=18){
+        document.getElementById("ss").innerHTML="can drive"
+      }else{
+        document.getElementById("ss").innerHTML="cannot drive"
+      }
+    }
+  </script>
+</body>
+</html>

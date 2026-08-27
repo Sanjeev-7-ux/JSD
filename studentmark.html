@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="tel" placeholder="eng" id="eng">
+  <input type="tel" placeholder="tam" id="tam">
+  <input type="tel" placeholder="sci" id="sci">
+  <input type="tel" placeholder="mat" id="mat">
+  <input type="tel" placeholder="soc" id="soc">
+  <button onclick="f2()">total & average</button>
+  <p id="d3"></p>
+  <p id="d4"></p>
+  <script>
+    function f2(){
+      let a = Number(document.getElementById("eng").value;)
+      let b = (document.getElementById("tam").value;
+      let c = document.getElementById("sci").value;
+      let d = document.getElementById("mat").value;
+      let e = document.getElementById("soc").value;
+      let x = a+b+c+d+e;
+      let z = x/5;
+      document.getElementById("d3").innerHTML="your total :"+x
+      document.getElementById("d4").innerHTML="your average :"+z
+    }
+  </script>
+</body>
+</html>

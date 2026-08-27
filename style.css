@@ -1,0 +1,36 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+#box {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 30px;
+    border: 2px solid violet;
+    border-radius: 15px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#d3 {
+    font-size: 20px;
+    font-weight: bold;
+}

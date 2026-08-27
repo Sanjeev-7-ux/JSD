@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+</head>
+
+<body>
+
+  <form>
+    <input type="text" id="hello">
+    <input type="password" id="hi">
+    <p id="z1"></p>
+  </form>
+  <button onclick="hey()">check</button>
+  <script>
+    function hey(){
+      let a=document.getElementById("hello").value;
+      let b=document.getElementById("hi").value;
+      if(a == "admin" && b == 1234){
+        document.getElementById("z1").innerHTML="sucess"
+      }else{
+        document.getElementById("z1").innerHTML="login failed"
+      }
+    }
+  </script>
+
+</body>
+</html>

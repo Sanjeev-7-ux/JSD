@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=asw, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #d1{
+      background-color: #18ef58;
+      border-color:white;
+      height: 200px;
+      width: 200px;
+
+    }
+  </style>
+</head>
+<body>
+  <div id="d1"></div>
+  <button onclick = "h1()" ondblclick="h2()"> click </button>
+  <script>
+    function h1(){
+      document.getElementById("d1").style.backgroundColor="yellow"
+      document.getElementById("d1").style.height="400px"
+      document.getElementById("d1").style.width="400px"
+      document.getElementById("d1").style.transition="2s"
+    
+    }
+    function h2(){
+      document.getElementById("d1").style.height="200px"
+      document.getElementById("d1").style.width="200px"
+      document.getElementById("d1").style.backgroundColor="violet"
+
+    }
+  </script>
+</body>
+</html>

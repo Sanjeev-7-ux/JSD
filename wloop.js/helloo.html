@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let suma = 0;
+let count = 0;
+
+for (let i = 1; i <= 1000; i++) {
+
+    let n = i;
+    let original = n;
+    let sum = 0;   // Reset sum for every number
+
+    while (n > 0) {
+
+        let rem = n % 10;
+
+        sum = sum + (rem * rem * rem);
+
+        n = parseInt(n / 10);
+    }
+
+    if (sum == original) {
+
+        count++;
+        suma = suma + sum;
+
+        document.write(original + " is an Armstrong number<br>");
+    }
+}
+
+document.write("<br>Total Armstrong numbers = " + count);
+  </script>
+</body>
+</html>

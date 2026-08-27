@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>push</title>
+</head>
+<body>
+    <input type="text" id="text">
+    <input type="button" value="add" onclick="add()">
+    <input type=" button" value="remove" onclick="remove()">
+
+    <script>
+
+        let a = [];
+
+        function add(){
+            let u_inp = document.getElementById("text").value;
+
+            a.push(u_inp);
+            //  document.getElementById("text").value= ""
+
+            for(let i=0;i<a.length;i++){
+                console.log(a[i]);
+                
+            }
+
+           //  document.getElementById("text").innerHTML= ""
+        }
+        function revmove(){
+            let u_inp = document.getElementById("text").value;
+            a.push(u_inp);
+            for(let i=0;i<a.length;i++){
+                 console.log(a[i]);
+    
+}
+        }
+
+    </script>
+</body>
+</html>

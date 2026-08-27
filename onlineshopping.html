@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Offer</title>
+    <link rel="stylesheet" href="stylea.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Online Shopping Offer</h2>
+
+        <input type="number" id="amount" placeholder="Enter Purchase Amount">
+
+        <input type="text" id="premium" placeholder="Premium Customer? yes/no">
+
+        <button onclick="checkOffer()">Check Offer</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script>
+    function checkOffer() {
+
+        let amount = Number(document.getElementById("amount").value);
+        let premium = document.getElementById("premium").value;
+
+        if (amount >= 2000) {
+
+            if (premium == "yes") {
+                document.getElementById("result").innerHTML = "20% Discount";
+            } else {
+                document.getElementById("result").innerHTML = "10% Discount";
+            }
+
+        } else {
+            document.getElementById("result").innerHTML = "No Discount";
+        }
+    }
+    </script>
+
+</body>
+</html>
